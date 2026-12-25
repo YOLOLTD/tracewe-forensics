@@ -1,0 +1,4 @@
+kind,source,destination,protocol,send_ref,receive_ref,out_network,out_asset,out_raw,recipient
+swap,S02,S03,DexExample,fill17,fill17,Ethereum,coinB,998000000,A1
+bridge,B01,B02,BridgeExample,msg71,msg71,BSC,coinC,996000000000000000000,B2
+bridge,B03,,BridgeExample,msg72,,Ethereum,coinB,,Z1

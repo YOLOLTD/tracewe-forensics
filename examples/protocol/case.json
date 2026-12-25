@@ -1,0 +1,6 @@
+{
+  "schema": "tracewe-forensics/1",
+  "case_id": "FICT-BRIDGE",
+  "seed": "S01",
+  "coverage": "虚构练习。只含一组兑换、一组有两端回执的跨链记录、一项未能核对的桥接与两笔资金池记录。映射由输入声明。"
+}

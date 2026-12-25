@@ -1,0 +1,9 @@
+id,network,tx_hash,event_index,kind,asset_id,symbol,decimals,amount_raw,from_address,to_address,time
+S01,Ethereum,ET020,1,transfer,coinA,USDT,6,1000000000,Origin,A1,2026-05-02T00:00:00Z
+S02,Ethereum,ET021,2,swap_in,coinA,USDT,6,1000000000,A1,Router,2026-05-02T00:03:00Z
+S03,Ethereum,ET021,4,swap_out,coinB,USDC,6,998000000,DexPool,A1,2026-05-02T00:03:00Z
+B01,Ethereum,ET022,7,bridge_send,coinB,USDC,6,998000000,A1,BridgeA,2026-05-02T00:08:00Z
+B02,BSC,BS110,3,bridge_receive,coinC,USDC,18,996000000000000000000,BridgeB,B2,2026-05-02T00:12:00Z
+M01,BSC,BS111,5,mixer_in,coinC,USDC,18,500000000000000000000,B2,MixPool,2026-05-02T00:19:00Z
+M02,BSC,BS112,4,mixer_out,coinC,USDC,18,500000000000000000000,MixPool,C3,2026-05-02T00:20:00Z
+B03,BSC,BS113,8,bridge_send,coinC,USDC,18,496000000000000000000,B2,BridgeB,2026-05-02T00:21:00Z
