@@ -1,0 +1,5 @@
+table,row,filename,locator
+receipts.csv,2,R01.txt,第2行
+receipts.csv,3,R01.txt,第3行
+receipts.csv,4,R01.txt,第4行
+receipts.csv,5,R01.txt,第5行

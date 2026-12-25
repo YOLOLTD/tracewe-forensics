@@ -1,0 +1,9 @@
+id,network,tx_hash,event_index,kind,asset_id,symbol,decimals,amount_raw,from_address,to_address,time
+T01,TRON,TR001,0,transfer,usdt-tr,USDT,6,10000000000,Start,A,2026-05-02T01:00:00Z
+D01,TRON,TR002,3,deposit,usdt-tr,USDT,6,10000000000,A,GateX,2026-05-02T01:05:00Z
+D02,TRON,TR003,1,deposit,usdt-tr,USDT,6,500000000,B,GateX,2026-05-02T01:30:00Z
+W01,Ethereum,ET011,6,withdrawal,usdt-eth,USDT,6,9400000000,DeskX,B1,2026-05-02T02:00:00Z
+T02,Ethereum,ET012,1,transfer,usdt-eth,USDT,6,5000000000,B1,C1,2026-05-02T02:03:01Z
+T03,Ethereum,ET012,2,transfer,usdt-eth,USDT,6,4300000000,B1,C2,2026-05-02T02:03:01Z
+T04,Ethereum,ET013,0,transfer,usdt-eth,USDT,6,4900000000,C1,Hub,2026-05-02T03:10:00Z
+T05,Ethereum,ET014,2,transfer,usdt-eth,USDT,6,4000000000,C2,Hub,2026-05-02T03:11:00Z

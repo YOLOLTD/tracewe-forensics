@@ -1,0 +1,5 @@
+direction,platform,account_ref,record_id,network,tx_hash,event_index,asset_id,decimals,amount_raw,address,booked_at
+deposit,X,ACC7,IN01,TRON,TR002,3,usdt-tr,6,10000000000,GateX,2026-05-02T09:12:00+08:00
+withdrawal,X,ACC7,OUT01,Ethereum,ET011,6,usdt-eth,6,9400000000,B1,2026-05-02T09:55:00+08:00
+deposit,X,ACC9,IN02,TRON,TR003,1,usdt-tr,6,501000000,GateX,2026-05-02T09:33:00+08:00
+withdrawal,X,ACC7,OUT02,Ethereum,ET044,,usdt-eth,6,71000000,Z,2026-05-02T11:30:00+08:00
