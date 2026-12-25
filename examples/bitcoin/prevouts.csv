@@ -1,0 +1,3 @@
+spend_tx_hash,input_index,prev_tx_hash,prev_index
+bt3,0,bt1,0
+bt3,1,bt2,1

@@ -1,0 +1,6 @@
+{
+  "schema": "tracewe-forensics/1",
+  "case_id": "FICT-BTC",
+  "seed": "U01",
+  "coverage": "虚构练习。输入使用前序交易与输出序号。未确认找零、协同支付或输入人身份。"
+}

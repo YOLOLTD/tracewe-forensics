@@ -1,0 +1,6 @@
+id,network,tx_hash,event_index,kind,asset_id,symbol,decimals,amount_raw,from_address,to_address,time
+U01,Bitcoin,bt1,0,utxo,BTC,BTC,8,8000000,NA,scriptA,2026-05-02T01:00:00Z
+U02,Bitcoin,bt2,1,utxo,BTC,BTC,8,2000000,NA,scriptB,2026-05-02T01:10:00Z
+U03,Bitcoin,bt3,0,utxo,BTC,BTC,8,6000000,NA,scriptC,2026-05-02T01:20:00Z
+U04,Bitcoin,bt3,1,utxo,BTC,BTC,8,3990000,NA,scriptD,2026-05-02T01:20:00Z
+U05,Bitcoin,bt4,0,utxo,BTC,BTC,8,9000000,NA,scriptA,2026-05-02T01:30:00Z
