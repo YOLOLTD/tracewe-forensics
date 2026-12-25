@@ -1,0 +1,4 @@
+interface:
+  display_name: "TraceWe 智能追踪与调查取证"
+  short_description: "从授权流水追踪虚拟资产，核对平台回函，整理断点与可复核的调查依据。"
+  default_prompt: "用 $tracewe-forensics 核对我提供的虚拟资产流水和回函，沿起始事件追踪，列出已核实记录、待核查分支和需要补充的材料。"
