@@ -1,0 +1,5 @@
+虚构平台 X　节选。账户、交易及地址均为练习代号。以下时间为北京时间。
+IN01   ACC7  充值  2026-05-02 09:12:00  TRON      TR002  3  usdt-tr   10000  GateX
+OUT01  ACC7  提币  2026-05-02 09:55:00  Ethereum  ET011  6  usdt-eth  9400   B1
+IN02   ACC9  充值  2026-05-02 09:33:00  TRON      TR003  1  usdt-tr   501    GateX
+OUT02  ACC7  提币  2026-05-02 11:30:00  Ethereum  ET044  -  usdt-eth  71     Z
